@@ -6,3 +6,6 @@ Comentário de bloco no dart
 
 */
 
+void main() {
+  print("Olá Mundo");
+}
